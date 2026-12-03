@@ -191,7 +191,7 @@ footer a{color:#c9dce8;text-decoration:none} footer a:hover{color:#fff}
 <div class="links">
 <a href="mailto:christiane@kaiser-cx.com">christiane@kaiser-cx.com</a>
 <a href="impressum.html">Legal Notice</a>
-<a href="datenschutz.html">Privacy Policy</a>
+<a href="privacy.html">Privacy Policy</a>
 </div>
 </div></footer>
 <dialog id="dl" style="border:0;border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);font-family:'Sora',sans-serif">
@@ -217,5 +217,6 @@ fetch('https://formspree.io/f/xpqolplw',{method:'POST',body:fd,headers:{Accept:'
 document.getElementById('nlf').addEventListener('submit',function(e){e.preventDefault();var f=this,m=document.getElementById('nlm');
 fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;m.textContent='Thank you. You are on the list.';f.reset()}).catch(function(){m.textContent='Something went wrong. Please email christiane@kaiser-cx.com.'})});
 </script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7fdf7abc37ff46c6bea74481a9a47e6e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
