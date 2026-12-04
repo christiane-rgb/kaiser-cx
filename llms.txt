@@ -14,4 +14,4 @@
 - Location: Berlin, Germany; works across Germany and internationally
 - Contact: christiane@kaiser-cx.com
 - LinkedIn: https://www.linkedin.com/in/christiane-kaiser-9a90207
-- Implementation partner for AI automation: Pollup AI (https://pollup.ai)
+- Implementation partner for AI automation: Pollup AI (https://pollup.net)
