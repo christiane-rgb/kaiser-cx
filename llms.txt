@@ -1,17 +1,26 @@
 # Kaiser CX
 
-> Kaiser CX is a Berlin-based consultancy led by Christiane Kaiser. It helps Customer Success and operations teams turn expert judgement into AI-supported decision making, using the technology they already have (e.g. HubSpot), and offers interim leadership for business and customer operations.
+> Kaiser CX is an independent consultancy for Customer Success, Commercial Operations and AI transformation, founded and led by Christiane Kaiser. It helps growing B2B companies develop their commercial processes, customer organisations and operational structures – from strategy and interim leadership to hands-on implementation. Based in Berlin, with projects in Germany, Austria, Switzerland and internationally.
 
 ## Key pages
-- [Home](https://kaiser-cx.com/): what Kaiser CX does, where it pays off, how to start
-- [Christiane Kaiser](https://kaiser-cx.com/christiane-kaiser.html): profile, services (interim leadership, business and customer operations, AI-enabled process transformation), how she works, client recommendation
+- [Home (English)](https://kaiser-cx.com/): what Kaiser CX does, where it pays off, how to start
+- [Startseite (Deutsch)](https://kaiser-cx.com/de/): Leistungen (Customer Success Strategy & Operations, Business Operations, AI Transformation), Formen der Zusammenarbeit (Beratung, Interim Leadership, Umsetzung), Praxisbeispiel Rail-Flow, FAQ
+- [Christiane Kaiser](https://kaiser-cx.com/christiane-kaiser.html): profile, services (interim leadership, business and customer operations, AI-enabled process transformation), how she works, full client recommendation
 - [Insights](https://kaiser-cx.com/insights.html): case study, whitepaper, articles, newsletter
 - [Rail-Flow case study](https://kaiser-cx.com/rail-flow-case-study.html): 16-week Customer Success foundation project, from spreadsheet to structured HubSpot data and an AI-assisted signal layer
 - [Whitepaper: From Signal to Action](https://kaiser-cx.com/from-signal-to-action.html): why churn is a timing problem and what Agentic AI changes (with Pollup AI)
 
+## Services
+- Customer Success strategy and operating models, segmentation and scalable coverage models, onboarding, adoption, retention and expansion, CS operations, KPIs and forecasting
+- Business / commercial operations: process and organisational development, roles and interfaces, data and reporting structures, operational excellence
+- AI transformation: AI readiness and potential analysis, use-case identification, AI-supported workflows and automation, integration into existing systems
+- Formats: consulting, interim leadership, implementation
+
 ## Facts
-- Founder: Christiane Kaiser, 15+ years in B2B SaaS, almost 10 years leading international Customer Success teams across EMEA, formerly Brandwatch
-- Location: Berlin, Germany; works across Germany and internationally
+- Founder: Christiane Kaiser, 15+ years in B2B SaaS, almost 10 years in leadership roles across Customer Success, Sales and commercial customer development; formerly Brandwatch
+- Worked with international companies such as Siemens, Roche, L'Oréal, Porsche and Manchester United
+- Location: Berlin, Germany; projects in Germany, Austria, Switzerland and internationally
+- Languages: German, English
 - Contact: christiane@kaiser-cx.com
 - LinkedIn: https://www.linkedin.com/in/christiane-kaiser-9a90207
 - Implementation partner for AI automation: Pollup AI (https://pollup.net)
