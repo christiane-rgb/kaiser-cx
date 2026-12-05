@@ -1,6 +1,6 @@
 # Kaiser CX
 
-> Kaiser CX is an independent consultancy for Customer Success, Commercial Operations and AI transformation, founded and led by Christiane Kaiser. It helps growing B2B companies develop their commercial processes, customer organisations and operational structures – from strategy and interim leadership to hands-on implementation. Based in Berlin, with projects in Germany, Austria, Switzerland and internationally.
+> Kaiser CX is an independent consultancy for Customer Success, Business Operations and AI transformation, founded and led by Christiane Kaiser. It helps growing B2B companies develop their commercial processes, customer organisations and operational structures – from strategy and interim leadership to hands-on implementation. Based in Berlin, with projects in Germany, Austria, Switzerland and internationally.
 
 ## Key pages
 - [Home (English)](https://kaiser-cx.com/): what Kaiser CX does, where it pays off, how to start
@@ -12,7 +12,7 @@
 
 ## Services
 - Customer Success strategy and operating models, segmentation and scalable coverage models, onboarding, adoption, retention and expansion, CS operations, KPIs and forecasting
-- Business / commercial operations: process and organisational development, roles and interfaces, data and reporting structures, operational excellence
+- Business operations: process and organisational development, roles and interfaces, data and reporting structures, operational excellence
 - AI transformation: AI readiness and potential analysis, use-case identification, AI-supported workflows and automation, integration into existing systems
 - Formats: consulting, interim leadership, implementation
 
