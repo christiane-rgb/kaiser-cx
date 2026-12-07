@@ -14,6 +14,7 @@
 - Customer Success strategy and operating models, segmentation and scalable coverage models, onboarding, adoption, retention and expansion, CS operations, KPIs and forecasting
 - Business operations: process and organisational development, roles and interfaces, data and reporting structures, operational excellence
 - AI transformation: AI readiness and potential analysis, use-case identification, AI-supported workflows and automation, integration into existing systems
+- CRM process design: mapping customer and commercial processes in CRM systems such as HubSpot, so that data maintenance becomes a natural step in the workflow rather than an extra task
 - Formats: consulting, interim leadership, implementation
 
 ## Facts
